@@ -1,0 +1,36 @@
+[gd_scene load_steps=3 format=2]
+
+[ext_resource path="res://Start Menu.gd" type="Script" id=1]
+[ext_resource path="res://antique-letter-coffee-glasses-desk-background-mystery-story-375001980.webp" type="Texture" id=2]
+
+[node name="Control" type="Control"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource( 1 )
+
+[node name="CenterContainer" type="CenterContainer" parent="."]
+margin_right = 1027.0
+margin_bottom = 604.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer"]
+margin_left = 472.0
+margin_top = 283.0
+margin_right = 555.0
+margin_bottom = 321.0
+
+[node name="Sprite" type="Sprite" parent="CenterContainer/VBoxContainer"]
+position = Vector2( 45, 19.75 )
+scale = Vector2( 1.2825, 1.3196 )
+texture = ExtResource( 2 )
+
+[node name="Label" type="Label" parent="CenterContainer/VBoxContainer"]
+margin_right = 83.0
+margin_bottom = 14.0
+
+[node name="Button" type="Button" parent="CenterContainer/VBoxContainer"]
+margin_top = 18.0
+margin_right = 83.0
+margin_bottom = 38.0
+text = "Start Game"
+
+[connection signal="pressed" from="CenterContainer/VBoxContainer/Button" to="." method="_on_button_pressed"]
